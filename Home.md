@@ -121,3 +121,5 @@ Click the third icon on the sidebar. This allows you to graphically run Git comm
 ![](https://github.com/harvard-cs179/coding-lab2/wiki/img/push.png)
 
 Now check your website online again!
+
+![](https://github.com/harvard-cs179/coding-lab2/wiki/img/after.png)
