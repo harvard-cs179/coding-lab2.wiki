@@ -99,7 +99,7 @@ This is the carousel component from Materialize:
 
 ### TODO 5: Make the team UI component responsive!
 That is, show two cards per row on a medium screen and one card per row on a small screen.
-Hint: Find a carousel component on your own: http://next.materializecss.com/
+Hint: Modify class names: http://next.materializecss.com/grid.html
 
 **On a medium screen:**
 
